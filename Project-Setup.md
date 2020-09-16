@@ -7,6 +7,8 @@
 4. Compileer vanuit de Makefile met `make` 
 5. Run je executable met `./Programma.exe`
 
+![](https://media.discordapp.net/attachments/751486676781760572/755731725446938624/unknown.png?width=1660&height=911)
+
 ## Linux 
 1. Installeer GCC/G++
 2. Clone de repo met `git clone git@github.com:martijnmelchers/avans-engine.git`
