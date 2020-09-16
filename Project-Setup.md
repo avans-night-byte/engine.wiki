@@ -2,7 +2,14 @@
 
 ## Windows 
 1. [Installeer MinGW](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download).
-2. ![](https://media.discordapp.net/attachments/751486676781760572/755825829761646592/unknown.png)
+2. Kies de juiste settings:
+
+![](https://media.discordapp.net/attachments/751486676781760572/755825829761646592/unknown.png)
+
+3. Zorg ervoor dat je de bin uit de installatie folder in de environment variables toevoegd.
+
+![](https://media.discordapp.net/attachments/751486676781760572/755826542801715350/unknown.png)
+
 2. Clone de repo met `git clone git@github.com:martijnmelchers/avans-engine.git`
 3. Maak je local Makefile met `cmake . -G "MinGW Makefiles"`
 4. Compileer vanuit de Makefile met `make` 
