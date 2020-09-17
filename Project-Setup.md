@@ -11,7 +11,7 @@
 ![](https://media.discordapp.net/attachments/751486676781760572/755826542801715350/unknown.png)
 
 2. Clone de repo met `git clone git@github.com:martijnmelchers/avans-engine.git`
-3. Maak je local Makefile met `cmake . -G "MinGW Makefiles"`
+3. Maak je local Makefile met `cmake -S . -B ./build -G "MinGW Makefiles"`
 4. Compileer vanuit de Makefile met `make` 
 5. Run je executable met `./Programma.exe`
 
