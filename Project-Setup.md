@@ -14,7 +14,7 @@
 5. Download de SDL submodule met `git submodule update --init --recursive`
 6. Build SDL en het Project met `cmake -S . -B ./build -G "MinGW Makefiles"`
 7. Compileer vanuit de Makefile met `make` in de nieuwe `build` folder.
-8. Run je executable in de `build` folder met `./Programma.exe`
+8. Run je executable in de `bin` folder met `./Programma.exe`
 
 ## Linux 
 1. Installeer GCC/G++
@@ -22,4 +22,4 @@
 3. Download de SDL submodule met `git submodule update --init --recursive`
 4. Maak je local Makefile met `cmake -S . -B ./build`
 5. Compileer vanuit de Makefile met `make` in de nieuwe `build` folder.
-6. Run de executable in de `build` folder met `./Programma`
+6. Run de executable in de `bin` folder met `./Programma`
