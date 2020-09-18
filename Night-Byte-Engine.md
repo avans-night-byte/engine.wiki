@@ -1,4 +1,4 @@
-Welcome to the avans-engine wiki!
+Welcome to the Night Byte Engine wiki!
 
 # Contents
 * [Project Setup](project-setup)
