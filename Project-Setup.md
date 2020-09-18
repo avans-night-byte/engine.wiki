@@ -12,14 +12,14 @@
 
 4. Clone de repo met `git clone git@github.com:martijnmelchers/avans-engine.git`
 5. Download de SDL submodule met `git submodule update --init --recursive`
-6. Maak je local Makefile met `cmake -S . -B ./build -G "MinGW Makefiles"`
-7. Compileer vanuit de Makefile met `make` 
+6. Build SDL en het Project met `cmake -S . -B ./build -G "MinGW Makefiles"`
+7. Compileer vanuit de Makefile met `make` in de nieuwe `build/bin` folder.
 8. Run je executable met `./Programma.exe`
 
 ## Linux 
 1. Installeer GCC/G++
 2. Clone de repo met `git clone git@github.com:martijnmelchers/avans-engine.git`
 3. Download de SDL submodule met `git submodule update --init --recursive`
-4. Maak je local Makefile met `cmake .`
-5. Compileer vanuit de Makefile met `make` 
+4. Maak je local Makefile met `cmake -S . -B ./build`
+5. Compileer vanuit de Makefile met `make` in de nieuwe `build/bin` folder.
 6. Run de executable met `./Programma`
