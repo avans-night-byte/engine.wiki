@@ -12,7 +12,13 @@
 
 4. Clone de repo met `git clone git@github.com:martijnmelchers/avans-engine.git`
 5. Download de SDL submodule met `git submodule update --init --recursive`
-6. Build SDL en het Project met `cmake -S . -B ./build -G "MinGW Makefiles"`
+6. Change directory naar Box2D submodule folder via de CMD/Powershell en voer de volgende commands uit:
+* mkdir build
+* cd build
+* cmake -DBOX2D_BUILD_DOCS=ON ..
+* cmake --build .
+* cmake --build . --target INSTALL
+6. Change Directory naar Project Folder (waar CMakeList.txt staat ) en build het project met `cmake -S . -B ./build -G "MinGW Makefiles"`
 7. Compileer vanuit de Makefile met `make` in de nieuwe `build` folder.
 8. Run je executable in de `bin` folder met `./Programma.exe`
 
