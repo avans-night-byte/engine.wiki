@@ -1,7 +1,3 @@
-Welcome to the Night Byte Engine wiki!
-
-# Contents
-
 ## Getting started
 * [Project Setup](project-setup)
 
