@@ -1,6 +1,6 @@
 ## Getting started
-* [Project Setup Windows](project-setup-windows)
-* [Project Setup Linux](project-setup-linux)
+* [Project Setup [Windows]](Project-Setup-[Windows])
+* [Project Setup [Linux]](Project-Setup-[Linux])
 
 ## Adapters
 * [Input Engine](Input-Engine)
