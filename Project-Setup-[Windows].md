@@ -7,7 +7,7 @@
 
 ![](https://media.discordapp.net/attachments/751486676781760572/755826542801715350/unknown.png)
 
-4. Clone de repo met `git clone git@github.com:martijnmelchers/avans-engine.git`
+4. Clone de repo met `git clone git@github.com:avans-night-byte/avans-engine.git`
 5. Download de SDL submodule met `git submodule update --init --recursive`
 6. Change directory naar Box2D submodule folder via de CMD/Powershell als admin mode en voer de volgende commands uit:
 * mkdir build
