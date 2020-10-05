@@ -15,6 +15,6 @@
 * cmake -DBOX2D_BUILD_DOCS=ON ..
 * cmake --build .
 * cmake --build . --target INSTALL
-6. Change Directory naar Project Folder (waar CMakeList.txt staat ) en build het project met `cmake -S . -B ./build -G "MinGW Makefiles"`
-7. Compileer vanuit de Makefile met `make` in de nieuwe `build` folder.
-8. Run je executable in de `bin` folder met `./Programma.exe`
+7. Change Directory naar Project Folder (waar CMakeList.txt staat ) en build het project met `cmake -S . -B ./build -G "MinGW Makefiles"`
+8. Compileer vanuit de Makefile met `make` in de nieuwe `build` folder.
+9. Run je executable in de `bin` folder met `./Programma.exe`
