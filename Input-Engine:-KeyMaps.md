@@ -1,5 +1,3 @@
-# Input Engine: KeyMaps
-
 De game loop roept telkens `getInput` aan, een functie in de `SDLInputEngineAdapter`. Deze functie polled steeds voor input van de user van de verschillende devices die connected zijn. We maken onderscheid tussen drie verschillende devices. `getInput` returned een `Input` struct wanneer een bepaald event type triggered. 
 
 | Index | Device   | Event Trigger              | Returns                   |
