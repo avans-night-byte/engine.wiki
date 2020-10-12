@@ -10,12 +10,14 @@
 4. [Installeer CMake](https://cmake.org/download/)
 5. Clone de repo met `git clone git@github.com:avans-night-byte/avans-engine.git`
 6. Download de SDL submodule met `git submodule update --init --recursive`
-7. Change directory naar Box2D submodule folder via de CMD/Powershell als admin mode en voer de volgende commands uit:
+
+~~7. Change directory naar Box2D submodule folder via de CMD/Powershell als admin mode en voer de volgende commands uit:
 * mkdir build
 * cd build
 * cmake -DBOX2D_BUILD_DOCS=ON ..
 * cmake --build .
-* cmake --build . --target INSTALL
+* cmake --build . --target INSTALL~~
+
 8. Change Directory naar Project Folder (waar CMakeList.txt staat ) en build het project met `cmake -S . -B ./build -G "MinGW Makefiles"`
 9. Compileer vanuit de Makefile met `make` in de nieuwe `build` folder.
 10. Run je executable in de `bin` folder met `./Programma.exe`
