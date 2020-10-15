@@ -41,19 +41,27 @@ De `keyCode` variablen worden opgehaald uit een pre-defined key map aan de hand 
 
 ## 2: Joystick KeyMap
 
-| SDL KeyCode                           | Returned KeyCode           | Intended Action |
-|---------------------------------------|----------------------------|-----------------|
-| `SDL_CONTROLLER_BUTTON_A`             | `CONTROLLER_BUTTON_A`      |                 |
-| `SDL_CONTROLLER_BUTTON_B`             | `CONTROLLER_BUTTON_B`      |                 |
-| `SDL_CONTROLLER_BUTTON_X`             | `CONTROLLER_BUTTON_X`      |                 |
-| `SDL_CONTROLLER_BUTTON_Y`             | `CONTROLLER_BUTTON_Y`      |                 |
-| `SDL_CONTROLLER_BUTTON_LEFTSHOULDER`  | `CONTROLLER_BUTTON_LB`     |                 |
-| `SDL_CONTROLLER_BUTTON_RIGHTSHOULDER` | `CONTROLLER_BUTTON_RB`     |                 |
-| `SDL_CONTROLLER_BUTTON_BACK`          | `CONTROLLER_BUTTON_SELECT` |                 |
-| `SDL_CONTROLLER_BUTTON_START`         | `CONTROLLER_BUTTON_START`  |                 |
-| `SDL_CONTROLLER_BUTTON_LEFTSTICK`     | `CONTROLLER_BUTTON_L3`     |                 |
-| `SDL_CONTROLLER_BUTTON_RIGHTSTICK`    | `CONTROLLER_BUTTON_R3`     |                 |
-| `SDL_CONTROLLER_BUTTON_DPAD_UP`       | `CONTOLLER_DPAD_UP`        |                 |
-| `SDL_CONTROLLER_BUTTON_DPAD_DOWN`     | `CONTROLLER_DPAD_DOWN`     |                 |
-| `SDL_CONTROLLER_BUTTON_DPAD_LEFT`     | `CONTROLLER_DPAD_LEFT`     |                 |
-| `SDL_CONTROLLER_BUTTON_DPAD_RIGHT`    | `CONTROLLER_DPAD_RIGHT`    |                 |
+| SDL KeyCode                           | Returned KeyCode                 | Intended Action |
+|---------------------------------------|--------------------------------- |-----------------|
+| `SDL_CONTROLLER_BUTTON_A`             | `CONTROLLER_BUTTON_A`            |                 |
+| `SDL_CONTROLLER_BUTTON_B`             | `CONTROLLER_BUTTON_B`            |                 |
+| `SDL_CONTROLLER_BUTTON_X`             | `CONTROLLER_BUTTON_X`            |                 |
+| `SDL_CONTROLLER_BUTTON_Y`             | `CONTROLLER_BUTTON_Y`            |                 |
+| `SDL_CONTROLLER_BUTTON_LEFTSHOULDER`  | `CONTROLLER_BUTTON_LB`           |                 |
+| `SDL_CONTROLLER_BUTTON_RIGHTSHOULDER` | `CONTROLLER_BUTTON_RB`           |                 |
+| `SDL_CONTROLLER_BUTTON_BACK`          | `CONTROLLER_BUTTON_SELECT`       |                 |
+| `SDL_CONTROLLER_BUTTON_START`         | `CONTROLLER_BUTTON_START`        |                 |
+| `SDL_CONTROLLER_BUTTON_LEFTSTICK`     | `CONTROLLER_BUTTON_L3`           |                 |
+| `SDL_CONTROLLER_BUTTON_RIGHTSTICK`    | `CONTROLLER_BUTTON_R3`           |                 |
+| `SDL_CONTROLLER_BUTTON_DPAD_UP`       | `CONTOLLER_DPAD_UP`              |                 |
+| `SDL_CONTROLLER_BUTTON_DPAD_DOWN`     | `CONTROLLER_DPAD_DOWN`           |                 |
+| `SDL_CONTROLLER_BUTTON_DPAD_LEFT`     | `CONTROLLER_DPAD_LEFT`           |                 |
+| `SDL_CONTROLLER_BUTTON_DPAD_RIGHT`    | `CONTROLLER_DPAD_RIGHT`          |                 |
+|                                       | `CONTROLLER_LEFT_JOYSTICK_UP`    | Move Up         |
+|                                       | `CONTROLLER_LEFT_JOYSTICK_DOWN`  | Move Down       |
+|                                       | `CONTROLLER_LEFT_JOYSTICK_LEFT`  | Move Left       |
+|                                       | `CONTROLLER_LEFT_JOYSTICK_RIGHT` | Move Right      |
+|                                       | `CONTROLLER_RIGHT_JOYSTICK_UP`   | Camera Up       |
+|                                       | `CONTROLLER_RIGHT_JOYSTICK_DOWN` | Camera Down     |
+|                                       | `CONTROLLER_RIGHT_JOYSTICK_LEFT` | Camera Left     |
+|                                       | `CONTROLLER_RIGHT_JOYSTICK_RIGHT`| Camera Right    |
