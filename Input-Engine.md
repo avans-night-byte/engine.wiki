@@ -39,7 +39,7 @@ De `keyCode` variablen worden opgehaald uit een pre-defined key map aan de hand 
 | `SDL_BUTTON_LEFT`  | `MOUSE_BUTTON_LEFT`  | Click Left      |
 | `SDL_BUTTON_RIGHT` | `MOUSE_BUTTON_RIGHT` | Click Right     |
 
-## 2: Joystick KeyMap
+## 2: Controller KeyMap
 
 | SDL KeyCode                           | Returned KeyCode                 | Intended Action |
 |---------------------------------------|--------------------------------- |-----------------|
