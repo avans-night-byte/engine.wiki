@@ -13,3 +13,10 @@
 7. Change Directory naar de root folder (waar CMakeList.txt staat ) en build het project met `cmake -S . -B ./build -G "MinGW Makefiles"`
 8. Compileer vanuit de Makefile met `make` in de nieuwe `build` folder.
 9. Run je executable in de `bin` folder met `./Programma.exe`
+
+# Msys2
+Voor Msys2 gebruikers is het belangrijk dat je libraries installeert voor je compiler.
+Gebruike volgende commands om de benodige libraries te installeren:
+* `pacman -S mingw-w64-x86_64-freetype`
+* `pacman -S mingw-w64-x86_64-xerces-c`
+* `pacman -S mingw-w64-x86_64-zlib`
